@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Convert an hourly wage to annual, monthly, biweekly and weekly gross pay, with hours and overtime options included.",
+    "featured": false,
+    "name": "Hourly to Salary Calculator",
+    "pricing": "Free",
+    "url": "https://veloapply.com/hourly-to-salary-calculator"
   }
 ]
