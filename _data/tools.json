@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Write a polite follow-up email after applying or interviewing. Pick your situation, add details, copy the ready message.",
+    "featured": false,
+    "name": "Follow-Up Email Generator",
+    "pricing": "Free",
+    "url": "https://veloapply.com/follow-up-email-generator"
   }
 ]
