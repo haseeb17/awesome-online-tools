@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Work out your last working day from your resignation date and notice period, with calendar and working days left.",
+    "featured": false,
+    "name": "Notice Period Calculator",
+    "pricing": "Free",
+    "url": "https://veloapply.com/notice-period-calculator"
   }
 ]
